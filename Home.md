@@ -1,13 +1,16 @@
 # LogViewer
 
-This package allows you to keep track of each one of your logs stored under storage_path('logs') for Laravel 5.
+This package allows you to keep track of each one of your logs stored under `storage_path('logs')` for Laravel 5.
 
 ## Features
-  - View and delete logs.
-  - Generate logs menu/tree (With localized level names).
+
+  - A great Log viewer API. 
+  - Ready to use (Views, Routes, controllers &hellip; Out of the box) [Note: No need to publish assets]
+  - View, paginate, filter, download and delete logs.
+  - Generate logs menu/tree (With localized levels).
   - Grouped logs by dates and levels.
-  - Well tested (100% code coverage with maximum code quality).
   - Works great with big logs !!
+  - Well tested (100% code coverage with maximum code quality).
 
 ## Table of contents
 1. [Requirements](https://github.com/ARCANEDEV/LogViewer/wiki/1.-Requirements)

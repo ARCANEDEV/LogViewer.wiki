@@ -5,7 +5,7 @@ This package allows you to keep track of each one of your logs stored under `sto
 ## Features
 
   - A great Log viewer API. 
-  - Ready to use (Views, Routes, controllers &hellip; Out of the box) [Note: No need to publish assets]
+  - Ready to use (routes, controllers, views &hellip; Out of the box and no need to publish assets)
   - View, paginate, filter, download and delete logs.
   - Generate logs menu/tree (With localized levels).
   - Grouped logs by dates and levels.
